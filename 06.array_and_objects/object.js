@@ -46,4 +46,6 @@ console.log(removed);
 console.log(num)
 
 //4.
-// pop() can 
+// pop() method removes and returns the last element of an array.
+
+//5 .

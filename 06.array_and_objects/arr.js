@@ -143,15 +143,16 @@
 
 // // 23-11-26
 
+
 // let person = {
 //     name : "William",
 //     age : 21,
 //     email : "willi@gmail.com"
 // }
-
 // console.log(person.name);
 // console.log(person.age);
 // console.log(person.email)
+
 
 
 // let person = {
@@ -165,10 +166,10 @@
 // console.log(person["firstname"])
  
 
+
 // let person ={
 //     name : "price",
 //     age: 21 ,
-
 // };
 // person.email ="prince123@gmail.com"
 // person["Phone number"] = 9852145645
@@ -182,16 +183,18 @@
 // }
 // console.log(person)
 
+
+
 // let person ={
 //    name : "Abhijit",
 //    age : 23 ,
 //    city : "Mumbai",
 //    "full name" :"Abhijit rana"
-
 // // };
-
 // person["full name"] = "Amit rana"
 // console.log(person)
+
+
 
 // let student = {
 //     name : "Darsh",
@@ -209,15 +212,16 @@
 // delete student["Enrollement Number"]
 // console.log(student)
 
+
 // let student = {
 //     name : "Mayank",
 //     age : 23,
 //     course : "CSE"
-
 // }
 // delete student.course;
 // console.log(student)
 
+//24/11/26
 
 // let person = {
 //     name: "Albert",
@@ -231,7 +235,6 @@
 //         return "Hello , I am " + this.name;
 //     }
 // }
-
 // console.log(person.greet());
 // console.log(person.name);
 // console.log(person.age);
@@ -239,21 +242,97 @@
 // console.log(person.address.city);
 // console.log(pesrson.address.pin);
 
-let product ={
-    name:"vivo v70 fe",
-    availableColour:[
-        "Moonsoon Blue",
-        "Glowing pink",
-        "Seltora Green",
-        "Crimsom Brown"
-    ],
-manufacturer: {
-    name:"Vivo Global limited",
-    country: "Japan"
-    },
-getDetails: function(){
-    return "This is a " + this.name + " product, manufactured by"+this.manufacturer.name
-    }
 
+
+// let product ={
+//     name:"vivo v70 fe",
+//     availableColour:[
+//         "Moonsoon Blue",
+//         "Glowing pink",
+//         "Seltora Green",
+//         "Crimsom Brown"
+//     ],
+// manufacturer: {
+//     name:"Vivo Global limited",
+//     country: "Japan"
+//     },
+// getDetails: function(){
+//     return "This is a " + this.name + " product, manufactured by"+this.manufacturer.name
+//     }
+// }
+// console.log(product.getDetails())
+
+
+// let course = {
+//     title: "Javascript",
+//     duration : 30 ,
+//     getInfo : function(){
+//         return "This is a "+this.title+" session"
+//     }
+// }
+// console.log(course.getInfo())
+
+
+// let person = {
+//     firstName: "Darsh",
+//     lastName: " Vaishnav",
+//     getFullName: function(){
+//         return this.firstName+ this.lastName;
+//     },
+//     isAdult: function(){
+//         if(this.age>=18){
+//             return true;
+//         }else{
+//             return false
+//         }
+
+//     }
+// }
+// console.log(person.getFullName());
+// console.log(person.isAdult())
+
+// 10 . Looping Through an Object
+
+// let student ={
+//     name : "Darsh",
+//     age : 19 ,
+//     collage : "CG X SU"
+// }
+
+// for (const key in student){
+//     console.log(key,"=>",student[key])
+// }
+
+
+// let student = {
+//     name : "Darsh" ,
+//     age : 19 ,
+//     degree : "CSE AI",
+//     section : "A"
+// }
+// for (const key in student){
+//     console.log(student[key])
+// }
+
+// let student = {
+//     name : "Aditya",
+//     age : 25,
+//     marks : {
+//         JavaScript : 95 ,
+//         Python : 98 ,
+//         Github : 85 ,     
+//     }
+// }
+// // console.log(studney.marks.Python)
+// for(const key in student.marks){
+//     console.log(key,"=>",student.marks[key])
+// }
+
+let company = {
+    name:"Coding Gita",
+    address:{
+        city : "Kalol",
+        pincode : 362001
+    },
+    employee : [Yash , Mayank , Lavya]
 }
-console.log(product.getDetails())
