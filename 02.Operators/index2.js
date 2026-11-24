@@ -6,13 +6,13 @@
 // console.log(7==1) //false
 // console.log(0== false) //true
 // console.log(1==false) //false
-// console.log(null =="") //fals
+// console.log(null =="") //false
 
 //1
-// let scannedId ="Da@2008"
-// let storedId = "Da@2008"
-// let isMatch = (scannedId===storedId)
-// console.log("The product Id is:",isMatch)
+let scannedId ="Da@2008"
+let storedId = "Da@2008"
+let isMatch = (scannedId===storedId)
+console.log("The product Id is:",isMatch)
 
 //2
 //let selectedPayment ="Online"

@@ -1,29 +1,29 @@
 // 1. Addition (+)
 
 
-// Q1: School Collection
-const class1Collection = 15000;
-const class2Collection = 12500;
-const totalCollection = class1Collection + class2Collection;
-console.log("Total School Collection: ₹" + totalCollection);
+// // Q1: School Collection
+// const class1Collection = 15000;
+// const class2Collection = 12500;
+// const totalCollection = class1Collection + class2Collection;
+// console.log("Total School Collection: ₹" + totalCollection);
 
-// Q2: Pages Read
-const morningPages = 18;
-const eveningPages = 25;
-const totalPagesRead = morningPages + eveningPages;
-console.log("Total Pages Read: " + totalPagesRead);
+// // Q2: Pages Read
+// const morningPages = 18;
+// const eveningPages = 25;
+// const totalPagesRead = morningPages + eveningPages;
+// console.log("Total Pages Read: " + totalPagesRead);
 
-// Q3: Items Sold
-const mondaySales = 125;
-const tuesdaySales = 178;
-const totalItemsSold = mondaySales + tuesdaySales;
-console.log("Total Items Sold: " + totalItemsSold);
+// // Q3: Items Sold
+// const mondaySales = 125;
+// const tuesdaySales = 178;
+// const totalItemsSold = mondaySales + tuesdaySales;
+// console.log("Total Items Sold: " + totalItemsSold);
 
 //Q4
-// let a = "10";
-// let b = 5;
-// let result = a + b;
-// console.log(result);//105
+let a = "10";
+let b = 5;
+let result = a + b;
+console.log(result);//105
 
 //Q5
 // let x = 5;

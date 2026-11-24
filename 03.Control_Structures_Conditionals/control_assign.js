@@ -892,10 +892,10 @@ const prompt = require('prompt-sync')();
 
 // // 6 .Ternary operator
 
-//1.
-// let num = Number(prompt("Enter an number:"));
-// let result = num % 7 == 0 ? "Number is divisible by 7" : "Number is not divisible by 7";
-// console.log(result);
+1.
+let num = Number(prompt("Enter an number:"));
+let result = num % 7 == 0 ? "Number is divisible by 7" : "Number is not divisible by 7";
+console.log(result);
 
 // //2.
 // let Temperature = Number(prompt("Enter an Temperature:"));
