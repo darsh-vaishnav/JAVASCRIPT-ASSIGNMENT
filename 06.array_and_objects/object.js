@@ -1,51 +1,432 @@
-// // 1.PUSH
-
-// // 1. 
-// var colours = ["Blue","Red","Green"];
-// colours.push("Orange","Yellow");
-// console.log(colours);
-
-// //2.
-// var numbers = [];
-// numbers.push(5);
-// numbers.push(10);
-// numbers.push(15);
-// console.log(numbers)
-
-// //3.
-// var stationary = ["Pen","Book"];
-// stationary.push("Eraser","Scale");
-// console.log(stationary)
-
-//4.
-// The push() add's the new element to the last of the array after completion of the array.
-
-// 5.
-// Yes, push() change the original array after adding the element .
+// let arr =[4,6,7,8,9];
+// let slicedArr=arr.slice(1,4);
+// console.log(slicedArr);
+// console.log(arr);
 
 
-// 2. POP()
+// let arr=[5,10,15,20,25,30]
+// console.log(arr.slice(2,6));
+//     // console.log(arr);
 
-//1.
-var number = [1,2,3,4,5];
-number.pop();
-console.log(number);
-number.pop();
-console.log(number)
 
-//2.
-var colours = ["Red", "Blue", "Green"];
-var removed = colours.pop();
-console.log(colours);
-console.log(removed);
+// let num =[10,20,30,40];
+// console.log(num.push(5));
+// console.log(num);
 
-//3.
-var num = [100,200,300,400];
-var removed = num.pop();
-console.log(removed);
-console.log(num)
+// console.log(num.unshift(0));
+// console.log(num);
 
-//4.
-// pop() method removes and returns the last element of an array.
+// let vowels =["v","a","e","i","o","u","z"];
+// console.log(vowels.pop());
+// console.log(vowels.shift());
+// console.log(vowels);
 
-//5 .
+
+// let festivals =["Holi","Diwali","Navratri","Ganesh Chaturthi"];
+// festivals.splice(2,1,"Chath Puja","Sankranti");
+// console.log(festivals)
+
+
+// let arr =[1,2,3,4,5];
+// arr.splice(1,2,100);
+// console.log(arr)
+
+// let arr =["Anil","Shubhash","Santosh","Anand"];
+// let newStr=arr.join("---");
+// console.log(newStr);
+
+// let arr =["Jawan","Bahubali","KGF","RRR"];
+// let str=arr.toString()
+// console.log(str)
+
+// let nums =[2,3,7,11,13,17];
+// console.log(nums.indexOf(11))
+// console.log(nums.indexOf(19))
+
+// let name = ["Anil","Akash","Santosh","Mansukh","Aryan"];
+// let index = name.indexOf("Santosh");
+// console.log(index);
+
+
+// let arr = [2,3,4,5,6];
+// arr.fill(0,1,4)
+// console.log(arr)
+// let arr1 = new Array(10).fill(0);
+// console.log(arr1)
+
+// let arr = [1,2,3,4,5,6];
+// arr.fill(10);
+// console.log(arr)
+
+// let arr =[1,2,3,4,5,6];
+// arr.fill(10,3,5);
+// console.log(arr);
+
+// var marks =[85, 92, 78, 96, 88];
+// marks.sort();
+// console.log(marks);
+// let topMarks = marks.slice(marks.length -2);
+// console.log(topMarks);
+// console.log(marks.slice(marks.length -2 ));
+// // marks.unshift(97);
+// // console.log(marks);
+// // marks.sort();
+// // console.log(marks);
+
+// let student ={
+//     name:"Anil",
+//     age:19,
+//     isStudent:true,
+//     marks:[89,98,90],
+//     address:{
+//         houseNo:123,
+//         streetName:"Kalol Road",
+//         city:"Kalol",
+//         pin:387221
+//     },
+//     greet :function(){
+//         return "Hello"
+//     }
+// }
+
+// let book = {
+//     title : "The United Nation",
+//     author:"Lal bahdur",
+// }
+
+// let employee ={
+//     name:"ALex",
+//     id:"KCE1344",
+//     department: "CSE"
+// }
+// console.log(employee);
+// console.log(employee.department);
+ 
+// a .  Object Literal (most common and recommended)
+
+// let product ={
+//     name:"Samsung Galaxy",
+//     price: 25000,
+//     yearOfManufacturing:2025
+// }
+
+// //b.Using new Object()
+// let student = new Object();
+// console.log(student)
+// student.name ="Arjun";
+// student.age =21;
+// student.marks = 98;
+// console.log(student)
+
+// //c . Constructor Function
+// function constructer(name, age, marks) {
+//     this.name = name;
+//     this.age = age;
+//     this.marks = marks;
+// }
+
+// const student1 = new constructer("Priya", 18, 90);
+
+// console.log(student1);
+
+// // ex2
+// function Car(brand,model,year){
+//     this.brand = brand;
+//     this.model = model;
+//     this.yearOfPublish = year;
+// }
+// let Hyundai = new Car("Hyundai","Aura",2020);
+// let Tata = new Car("Tata","Safari","2021")
+// console.log(Hyundai);
+// console.log(Tata)
+
+
+// // 23-11-26
+
+
+// let person = {
+//     name : "William",
+//     age : 21,
+//     email : "willi@gmail.com"
+// }
+// console.log(person.name);
+// console.log(person.age);
+// console.log(person.email)
+
+
+
+// let person = {
+//     username : "William123",
+//     "firstname":"Prince",
+//     "lastname":"William",
+//     age : 22,
+//     "email addresss" : "william123@gmail.com"
+// }
+// console.log(person["username"])
+// console.log(person["firstname"])
+ 
+
+
+// let person ={
+//     name : "price",
+//     age: 21 ,
+// };
+// person.email ="prince123@gmail.com"
+// person["Phone number"] = 9852145645
+// person.hobbies = ["Playing", "Drawing","Gardening"]
+// person.address = {
+//     city : "Kalol",
+//     pin : 320321
+// }
+// person.greet =function(){
+//     console.log("Hello")
+// }
+// console.log(person)
+
+
+
+// let person ={
+//    name : "Abhijit",
+//    age : 23 ,
+//    city : "Mumbai",
+//    "full name" :"Abhijit rana"
+// // };
+// person["full name"] = "Amit rana"
+// console.log(person)
+
+
+
+// let student = {
+//     name : "Darsh",
+//     age :19,
+//     course : "CSE"
+// }
+// student.name = "Darshit"
+// console.log(student)
+// student.name = "Dax"
+// console.log(student)
+// student.course = "Electrical"
+// console.log(student.course)
+// delete student.course;
+// delete student.username;
+// delete student["Enrollement Number"]
+// console.log(student)
+
+
+// let student = {
+//     name : "Mayank",
+//     age : 23,
+//     course : "CSE"
+// }
+// delete student.course;
+// console.log(student)
+
+//24/11/26
+
+// let person = {
+//     name: "Albert",
+//     age : 22,
+//     hobbies : ["Playing","singing"],
+//     address : {
+//         city : "Delhi",
+//         pin :415212
+//     },
+//     greet : function(){
+//         return "Hello , I am " + this.name;
+//     }
+// }
+// console.log(person.greet());
+// console.log(person.name);
+// console.log(person.age);
+// console.log(person.hobbies);
+// console.log(person.address.city);
+// console.log(pesrson.address.pin);
+
+
+
+// let product ={
+//     name:"vivo v70 fe",
+//     availableColour:[
+//         "Moonsoon Blue",
+//         "Glowing pink",
+//         "Seltora Green",
+//         "Crimsom Brown"
+//     ],
+// manufacturer: {
+//     name:"Vivo Global limited",
+//     country: "Japan"
+//     },
+// getDetails: function(){
+//     return "This is a " + this.name + " product, manufactured by"+this.manufacturer.name
+//     }
+// }
+// console.log(product.getDetails())
+
+
+// let course = {
+//     title: "Javascript",
+//     duration : 30 ,
+//     getInfo : function(){
+//         return "This is a "+this.title+" session"
+//     }
+// }
+// console.log(course.getInfo())
+
+
+// let person = {
+//     firstName: "Darsh",
+//     lastName: " Vaishnav",
+//     getFullName: function(){
+//         return this.firstName+ this.lastName;
+//     },
+//     isAdult: function(){
+//         if(this.age>=18){
+//             return true;
+//         }else{
+//             return false
+//         }
+
+//     }
+// }
+// console.log(person.getFullName());
+// console.log(person.isAdult())
+
+// 10 . Looping Through an Object
+
+// let student ={
+//     name : "Darsh",
+//     age : 19 ,
+//     collage : "CG X SU"
+// }
+
+// for (const key in student){
+//     console.log(key,"=>",student[key])
+// }
+
+
+// let student = {
+//     name : "Darsh" ,
+//     age : 19 ,
+//     degree : "CSE AI",
+//     section : "A"
+// }
+// for (const key in student){
+//     console.log(student[key])
+// }
+
+// let student = {
+//     name : "Aditya",
+//     age : 25,
+//     marks : {
+//         JavaScript : 95 ,
+//         Python : 98 ,
+//         Github : 85 ,     
+//     }
+// }
+// // console.log(studney.marks.Python)
+// for(const key in student.marks){
+//     console.log(key,"=>",student.marks[key])
+// }
+
+// let company = {
+//     name:"Coding Gita",
+//     address:{
+//         city : "Kalol",
+//         pincode : 362001
+//     },
+//     employee : [Yash , Mayank , Lavya]
+// }
+
+
+// 25/11/26
+
+// //1. Array of objects => Object inside an array ;
+ 
+// //const data = [{},{},{}]
+
+// const games = [
+//     {name:"GTA 6", genre: "Action", rating:9.5},
+//     {name:"FIFA", genre: "Sports", rating:9.2},
+//     {name:"THE LAST OF US", genre: "Adventure", rating:9.7}
+// ];
+
+// // console.log(games[2].name);
+// // console.log(games[2].genre);
+// for (let i=0; i<games.length; i++){
+//     console.log("Name of The Game =>", games[i].name);
+//     console.log("Genre of The Game =>", games[i].genre);
+//     console.log("Ratimg of The Game =>", games[i].rating);
+//     console.log("-----------------------------------------")
+// }
+
+// const product = [
+//     {name:"vivo x300", price:90000},
+//     {name:"vivo x300 pro", price:130000},
+//     {name:"vivo x300 ultra", price:170000},
+//     {name:"vivo x300 fe", price:85000}
+// ]
+// for (let i=0; i<product.length;i++){
+//     console.log(product[i].name);
+//     console.log(product[i].price)
+// }
+
+
+// const students = [
+//     {name:"Ritvik",marks:98},
+//     {name:"Ayush", marks:99},
+//     {name:"Sarthak", marks:78}
+// ]
+// let highest =0;
+// let topper = "";
+// for (let i=0; i<students.length;i++){
+//     if(students[i].marks>highest){
+//         highest = students[i].marks;
+//         topper = students[i].marks;
+//     }
+// }
+// console.log(topper)
+
+//13. Object and arrays
+
+const arr = [1,2,3]
+
+//2.Acess of an le =>
+
+
+// //obj => via ket(using dot or bracket notation);
+// const obj = {
+//     name = "adarsh"
+// }
+// obj.name or obj["name"] => accessing value using Key
+// //arr => via index ;
+// const arr = [1,2,3]
+// //arr[2] => accessing element using index
+
+// //3.Best for =>
+    //obj => to store an entity (book, student , product , employee)
+const student = {
+    name:"Anita",age:23
+}
+
+
+const book = [
+    {name:"", price:90000},
+    {name:"vivo x300 pro", price:130000},
+    {name:"vivo x300 ultra", price:170000},
+    {name:"vivo x300 fe", price:85000}
+]
+for (let i=0; i<product.length;i++){
+    console.log(product[i].name);
+    console.log(product[i].price)
+}
+const students = {
+    name: "Aryan",
+    age : 25,
+    college : "Su"
+}
+//console.log("Collage"in student); // true
+console.log("Collage" in student)
+console.log("course"in student)
+
+let keys = Object.keys(student);
+console.log(keys);
