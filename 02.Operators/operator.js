@@ -348,10 +348,10 @@ console.log(city);
 let piValue = 3.14159;
 console.log(piValue);
 
-//Q6
-let a, b, c;
-a = b = c = 10;
-console.log(a, b, c);//10 10 10
+// //Q6
+// let a, b, c;
+// a = b = c = 10;
+// console.log(a, b, c);//10 10 10
 
 //Q7
 let x = 5;

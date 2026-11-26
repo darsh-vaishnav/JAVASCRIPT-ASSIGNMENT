@@ -404,29 +404,104 @@ const arr = [1,2,3]
 
 // //3.Best for =>
     //obj => to store an entity (book, student , product , employee)
-const student = {
-    name:"Anita",age:23
-}
+// const student = {
+//     name:"Anita",age:23
+// }
 
 
-const book = [
-    {name:"", price:90000},
-    {name:"vivo x300 pro", price:130000},
-    {name:"vivo x300 ultra", price:170000},
-    {name:"vivo x300 fe", price:85000}
-]
-for (let i=0; i<product.length;i++){
-    console.log(product[i].name);
-    console.log(product[i].price)
-}
-const students = {
-    name: "Aryan",
-    age : 25,
-    college : "Su"
-}
-//console.log("Collage"in student); // true
-console.log("Collage" in student)
-console.log("course"in student)
+// const book = [
+//     {name:"", price:90000},
+//     {name:"vivo x300 pro", price:130000},
+//     {name:"vivo x300 ultra", price:170000},
+//     {name:"vivo x300 fe", price:85000}
+// ]
+// for (let i=0; i<product.length;i++){
+//     console.log(product[i].name);
+//     console.log(product[i].price)
+// }
+// const students = {
+//     name: "Aryan",
+//     age : 25,
+//     college : "Su"
+// }
+// //console.log("Collage"in student); // true
+// console.log("Collage" in student)
+// console.log("course"in student)
 
-let keys = Object.keys(student);
-console.log(keys);
+// let keys = Object.keys(student);
+// console.log(keys);
+
+// 26/11/26
+
+// let studentProfile ={
+//     name:"Darsh",
+//     age:19,
+//     marks:[90,94,96],
+//     getAverage(){
+//         let total = 0;
+//         for(let i =0; i<this.marks.length; i++){
+//             total+=this.marks[i]
+//         }
+//         let avg = total/3;
+//         return avg;
+//     }
+// }
+// console.log(studentProfile.getAverage())
+
+// let studentProfile ={
+//     name:"Darsh",
+//     age:19,
+//     marks:[90,94,96],
+//     getAverage(){
+//         let total = 0;
+//         for(let i =0; i<this.marks.length; i++){
+//             total+=this.marks[i]
+//         }
+//         let avg = total/this.marks.length;
+//         return avg;
+//     }
+// }
+// console.log(studentProfile.getAverage())
+
+// //1.using dot notation with variable
+// let data = {
+//     name: "Aniket "
+// }
+// let key = "name";
+// console.log(data[key])
+
+// //2. Forgotting quotes around string keys that contain spaces
+// let details={
+//     "first name":"Chirag"
+// }
+// console.log(details["first name"])
+
+// //3. Relying on the order of properties ;
+// const menu = {
+//     10:"Pizza",
+//     2:"Coffee",
+//     name: "codinggita Cafe"
+// }
+// let keyArr = object.keys(menu);
+// console.log(keyArr);
+
+// //4. Confusing Objects with arrays;
+
+// const data = [
+//     {city:"Ahemdabad",temp:[35,40,39]},
+//     {city:"Delhi",temp:[25,33,22]}
+// ]
+// console.log(data.temp[0])   //Err;
+
+// 5. Forgetting that this refers to the object that owns the method
+
+const profile ={
+    name : "Darsh",
+    greet(){
+        return "Hello. I am,"+this.name;
+    }
+}
+console.log(profile)
+
+
+
