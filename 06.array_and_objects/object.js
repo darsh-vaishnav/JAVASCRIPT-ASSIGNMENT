@@ -388,7 +388,7 @@
 
 //13. Object and arrays
 
-const arr = [1,2,3]
+// const arr = [1,2,3]
 
 //2.Acess of an le =>
 
@@ -495,13 +495,112 @@ const arr = [1,2,3]
 
 // 5. Forgetting that this refers to the object that owns the method
 
-const profile ={
-    name : "Darsh",
-    greet(){
-        return "Hello. I am,"+this.name;
-    }
-}
-console.log(profile)
+// const profile ={
+//     name : "Darsh",
+//     greet(){
+//         return "Hello. I am,"+this.name;
+//     }
+// }
+// console.log(profile)
 
 
 
+// const student = {
+//     name:"Darshit",
+
+// }
+// let detachedGreet = student.greet ;
+// console.log(detachedGreet()) // undefined
+
+
+// Create an array of 5 student objects containing name and marks. Print names and marks using a loop.
+
+// Array of 5 student objects
+// let students = [
+//     { name: "Darsh", marks: 85 },
+//     { name: "Mohit", marks: 90 },
+//     { name: "Krish", marks: 78 },
+//     { name: "Tarang", marks: 88 },
+//     { name: "Rahul", marks: 92 }
+// ];
+
+// for (let i = 0; i < students.length; i++) {
+//     students[i].address ={
+//         city:"Ahmedabad",
+//         pin:432543
+//     }
+// }
+// console.log(students)    
+
+// Create a course object with name, duration, topics (array), and instructor (object). Print the instructor’s name.
+
+// let course = {
+//     name:"CSE",
+//     duration:4,
+//     topic:["python","java","html"],
+//     instructor:{
+//         name: "Mayank",
+//         experience : "3 Years"
+//     }
+// }
+// console.log(course.instructor.name)
+
+//1. primitive Data type:
+// 2. Non prmitive datatype(Reference data type)
+
+// 1. Object is Ref DT => (Non primitve data type)
+
+    
+// let a =10;
+// let b =a;
+// b =20
+// console.log(b);
+// console.log(a);
+
+
+// let a ={
+//     name:"Suyash"
+// }
+// let b=a;
+// b.name = "suyog"
+// console.log(b);
+// console.log(a);
+
+// primitive Types => hold a single value 
+
+//call by value & Call by reference =>
+
+// function greet(name){
+//     name="Abhijeet"
+// }    
+// let user = "Akash";
+// greet(user);
+// console.log(user);
+
+// function greet(profile){   // Call by reference 
+//     profile.name = "abhijeet";
+// }
+
+// let person = {
+//     name :"Akshay"
+// }
+// greet(person)
+// console.log(user);
+
+// // Mutable => can modify the data in-place; example => objects , arrays;
+// // Immutable => can modify the data in - place ; ex => string , number , boolean , ...
+
+// let str = "Hello";
+// str[0]="h"
+// console.log(str);
+
+// let arr = ["H","e","l","l","o"];
+// arr[0]="h";
+// console.log(arr.join(""))
+
+// let obj = {
+//     name: "CodingGita"
+
+// }
+// obj.name = "CodingGita"   // mutable
+// console.log(obj)

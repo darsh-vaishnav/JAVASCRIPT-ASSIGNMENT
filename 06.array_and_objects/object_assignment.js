@@ -175,21 +175,64 @@
 
 // Section 4: Accessing Object Properties
 
-//1.
-let book = {
-    title: "JavaScript Basics",
-    author: "John",
-    pages: 250
-};
+// //1.
+// let book = {
+//     title: "JavaScript Basics",
+//     author: "John",
+//     pages: 250
+// };
 
-console.log(book);
+// console.log(book);
 
-//2.
-let product = {
-    name: "Laptop",
-    price: 50000,
-    available: true
-};
+// //2.
+// let product = {
+//     name: "Laptop",
+//     price: 50000,
+//     available: true
+// };
 
-console.log(product);
+// console.log(product);
 
+// // 3.
+// let student = {
+//     name: "Darsh",
+//     age: 19,
+//     city: "Ahmedabad"
+// };
+
+// let key = "name";
+
+// console.log(student[key]); 
+
+// //4.
+// let student = {
+//     name: "Darsh",
+//     age: 19,
+//     city: "Ahmedabad",
+//     course: "BCA",
+//     college: "Swarrnim"
+// };
+
+// console.log(student.name);
+// console.log(student.age);
+// console.log(student.city);
+// console.log(student.course);
+// console.log(student.college);
+
+// console.log(student["name"]);
+// console.log(student["age"]);
+// console.log(student["city"]);
+// console.log(student["course"]);
+// console.log(student["college"]);
+
+// //5.
+// let student = {
+//     name: "Darsh",
+//     age: 19,
+//     city: "Ahmedabad"
+// };
+
+// let key = "name";
+
+// console.log(student[key]);    
+// console.log(student.key);    
