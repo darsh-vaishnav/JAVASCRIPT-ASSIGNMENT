@@ -604,3 +604,262 @@
 // }
 // obj.name = "CodingGita"   // mutable
 // console.log(obj)
+
+// let str = "Hello";
+// let newstr = "h"+str.slice(1);
+// console.log(newstr);
+
+// let pet = "cat";
+// let loud =pet.toUpperCase();
+// console.log(loud);
+
+
+// immutable => solid Rock ;
+// mutable => rubber 
+
+// We can make the array & object immutable;
+
+
+// # trap  = >
+// const obj = {
+//     name :"abc"
+// }
+// obj.name = "xyz";
+// console.log(obj); // object  are mutable ,const does not make 
+// obj = {
+//     name:"xyz"
+// }
+// console.log(obj);
+
+// let s1 = {
+//     name: "Akshit",
+//     age :22
+// }
+// Object.freeze(s1);
+// s1.age =25;
+// delete s1 ["name"]
+// console.log(s1)
+
+// let nums = [10,20,30];
+// Object.freeze(nums);
+// nums.push(40);
+// nums[1]=22
+// console.log(nums)
+
+
+// const  person = {
+//     name: "Edward",
+//     age :23,
+//     country : "UK",
+//     greet(){
+//         return "Hello"+this.name
+//     }
+// };
+// console.log(Object.hasOwn(person,"age"));
+// console.log(Object.hasOwn(person,"city"));
+
+
+// let obj1 = {
+//     name:
+// }
+
+// 5. Copying array and object
+
+// const a = {
+//     name : "Ram"
+// }
+// const b = {}
+// b.name ="sham"
+// console.log(a,b);
+// //const b = a;
+
+// const b =Object.assign({},a)
+// b.name = "sham"
+// console.log(a,b)
+
+
+// const a = {
+//     name : "Ram"
+// }
+// const b = (...a)
+// b.name ="sham"
+// console.log(a,b);
+
+// const arr1 = ["Lavya","Tarang","Mayank"]
+// const arr2 =arr1;
+// arr2[1]="Mayur"
+// console.log(arr1)
+
+// // A . usingslice:
+// const arr2 = arr1;
+// arr2[1]="Mayur";
+// console.log(arr1,arr2);
+
+// // b .spread operator
+// const arr2 = [...arr1];
+// arr[1]="Mayuresh";
+// console.log(arr1,arr2)
+
+// //c.
+// for(const)
+
+// var person = {
+//     name:"Ravi",
+//     age:19,
+//     city:"Junagadh"
+// };
+// // above example is json formate
+// {
+//     "name"= "Ravi"
+//     "age" = "19"
+//     "city" = "Juagadh",
+//     "address":null,
+//     "marks"=[98,90,95],
+//     "isEligibleForExam": true,
+//     "collage" = (
+//         "name":"Jetc",
+//         "university"= "Ju"
+
+//     )
+
+// }
+
+// let jsonData = '{"name":"Snehal","marks":"97}'
+// let student = JSON.parse(jsonData)
+// console.log(jsonData,student);
+
+// const profile1 = {
+//     name:"Shailesh",
+//     age:23,
+//     address:{
+//         city:"Banglore",
+//         pin:123442
+//     }
+// }
+
+// const profile2 = {...profile1};
+// profile2.name = "Shailendr";
+// profile2.address.city = "Gandhinagar";
+// console.log(profile1);
+
+// A deep copy creates a completely independent copy of all shallow copy
+
+
+// const profile1 = {
+//     name:"Shailesh",
+//     age:23,
+//     address:{
+//         city:"Banglore",
+//         pin:123442
+//     }
+// }
+
+// const profile2 = JSON.parse(JSON.stringify(profile1));
+// profile2.address.city = "Gandhinagar";
+// console.log(profile1);
+
+// const profile = {
+//     username: "Darsh1980",
+//     email: "anad@gmail.com",
+//     address:
+//     {
+//         city:"Ahemdabad",
+//         "pin code" : 234563
+//     },
+//     authication:{
+//         registeredAt: "2nd January 2025",
+//         loggedIn : "19th August 2026 "
+//     }
+// };
+// console.log(profile.address.city)
+// console.log(profile["address"])
+
+// //2. Updating Nested Properties
+// profile.address.city = "Surat";
+// //3. Adding Nested Properties
+// profile.address.state = "Gujarat";
+// //4. Deleting Nested Properties
+// delete profile.address["pin code"];
+// console.log(profile)
+// //traversing nested properties
+// for(const key in profile.address){
+//     console.log(key,"=>",profile.address[key])
+// }
+// for (const ikey in profile.authication){
+//     console.log(ikey,"=>",profile.authication[ikey])
+// }
+
+// // searching nested properties
+// if("state" in profile.address){
+//     console.log("State property exists")
+// }else{
+//     console.log("State property does not exist")
+// }   
+
+const cart = [
+    {name: "Iphone 17" , price: 55000},
+    {name: "PS5" , price: 60000},
+    {name: "MacBook Pro" , price: 75000},
+]
+cart.splice(1,1);
+let query = "Iphone 17";
+let requiredProduct = null;
+for (let i=0; i<cart.length;i++){
+    if(cart[i].name === query){
+        requiredProduct = cart[i];
+        break;
+    }
+}
+
+//7.filtering an array of objects
+let lowest =55000;
+let highest =  75000;
+for (let i=0; i<cart.length;i++){
+    if(cart[i].price >= 55000 && cart[i].price <= 75000){
+        filteredProducts.push(cart[i]);
+    }
+}
+console.log(filteredProducts);
+//8.sorting
+cart.sort((a,b)=>a.price-b.price);
+console.log(cart);
+
+const student = [
+    {name: "A", marks: 85},
+    {name: "B", marks: 90},
+    {name: "C", marks: 78},
+    {name: "D", marks: 88},
+]
+let sortedStudents1 = [...student].sort(function(a,b){
+    return a.marks - b.marks;
+})
+console.log(sortedStudents1);    
+let sortedStudents2 = [...student].sort(function(a,b){
+    return b.marks - a.marks;
+})
+console.log(sortedStudents2);                                               
+
+var course = {
+    name: "Full Stack",
+    topics : ["HTML", "CSS","Javascript","python"]
+};
+console.log(course.topics[2])
+
+let institute = {
+
+    name :"SU",
+    dept : {
+        name : "CSE",
+        students: [
+            {name:"Akash" , marks:85 , rollNo: 19},
+            {name:"Ayush" , marks:95 , rollNo: 9},
+            {name:"Ashish" , marks:80 , rollNo: 29},
+        ]
+    }
+}
+console.log(institute.dept.students[1].marks);
+for (let i=0 ; i <=institute.dept.students.length-1; i++){
+    let Studentobj = institute.dept.students[i];
+    console.log(Studentobj)
+}
+
