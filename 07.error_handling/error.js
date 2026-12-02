@@ -58,3 +58,12 @@
 // W => Where the error/line no
 
 // console.log("Hello)
+
+// Try - Catch => lets you handle errors so programme does not stop completely.Catch
+
+// //syntax =>
+//     try{
+
+//     }catch(error){
+
+//     }
